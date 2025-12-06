@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Generated files
+temp/
+videos/
+*.mp4
+
+# OS
+.DS_Store
+Thumbs.db
